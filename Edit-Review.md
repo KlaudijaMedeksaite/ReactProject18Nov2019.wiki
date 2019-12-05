@@ -1,0 +1,1 @@
+On this page you are shown a form similar to that of Create Review except all the inputs are already filled in with the current data. Here you can edit the data and when finished click the "Change Review" button. Clicking this button updates the server redirects to the reviews page where you will see the review has been updated.
