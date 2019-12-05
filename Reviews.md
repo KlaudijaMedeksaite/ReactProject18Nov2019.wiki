@@ -1,0 +1,1 @@
+On this page you will see the reviews displayed as cards. Under each review there is a delete button as well as an edit button. On clicking delete, the review is deleted from the server and the reviews page is reloaded to show the remaining reviews. On clicking edit you are redirected to the edit reviews page.
